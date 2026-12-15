@@ -3,7 +3,7 @@ from operator import pos
 
 
 # with open("resources\\input.txt", encoding='utf-8') as file:
-with open("2026\\day03\\resources\\input.txt", encoding='utf-8') as file:
+with open("2026\\day04\\resources\\input.txt", encoding='utf-8') as file:
     intructions = [line.strip() for line in file.readlines()]
     def compare_padron(instruction, padron):
         for i in range(len(instruction)):
